@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Web - Introducción a HTML, CSS y JavaScript</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Arial', sans-serif;
+    }
+    .header-title {
+      background-color: #1d3557;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      margin-bottom: 40px;
+    }
+    .slide {
+      margin-bottom: 30px;
+    }
+    .card-header {
+      background-color: #1d3557;
+      color: white;
+    }
+    .card-body {
+      font-size: 16px;
+    }
+    .card img {
+      width: 50px;
+    }
+    .slide-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #1d3557;
+    }
+    .slide-content {
+      font-size: 1rem;
+      color: #333;
+    }
+    .exercise {
+      background-color: #f1faee;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header-title">
+    <h1>APP WEB</h1>
+    <p>Introducción a HTML, CSS y JavaScript</p>
+    <p>Facultad / Carrera: <strong>Informatica</strong></p>
+    <p>Fecha: <strong>2026</strong></p>
+    <p>Docente: <strong>Geovanny Bravo</strong></p>
+  </div>
+
+  <div class="container mt-4">
+    <!-- Slide 1 -->
+    <div class="card slide">
+      <div class="card-header">
+        <h5 class="slide-title">1. Introducción, sintaxis y estructura HTML</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="slide-content"><strong>¿Qué es HTML?</strong></p>
+            <p>HTML (HyperText Markup Language) es el lenguaje estándar para crear la estructura de páginas web.</p>
+            <p><strong>Estructura básica de un documento HTML:</strong></p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mi página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hola Mundo&lt;/h1&gt;
+    &lt;p&gt;Este es un párrafo.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="https://via.placeholder.com/150" alt="HTML Icon">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="card slide">
+      <div class="card-header">
+        <h5 class="slide-title">2. Formularios HTML</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="slide-content"><strong>¿Qué es un formulario?</strong></p>
+            <p>Los formularios permiten recolectar datos del usuario.</p>
+            <p><strong>Ejemplo básico:</strong></p>
+            <pre><code>&lt;form action="enviar.php" method="post"&gt;
+  &lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+  &lt;input type="text" id="nombre" name="nombre"&gt;
+  &lt;input type="submit" value="Enviar"&gt;
+&lt;/form&gt;</code></pre>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="https://via.placeholder.com/150" alt="Formulario Icon">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="card slide">
+      <div class="card-header">
+        <h5 class="slide-title">3. Introducción, selectores y propiedades CSS</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="slide-content"><strong>¿Qué es CSS?</strong></p>
+            <p>CSS se utiliza para diseñar las páginas web, controlando la apariencia de los elementos HTML.</p>
+            <p><strong>Ejemplo de propiedades CSS:</strong></p>
+            <pre><code>h1 {
+  color: #2c3e50;
+  font-size: 28px;
+  text-align: center;
+}
+
+.btn {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}</code></pre>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="https://via.placeholder.com/150" alt="CSS Icon">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="card slide">
+      <div class="card-header">
+        <h5 class="slide-title">4. Introducción general a JavaScript</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="slide-content"><strong>¿Qué es JavaScript?</strong></p>
+            <p>JavaScript es un lenguaje de programación que añade interactividad a las páginas web.</p>
+            <p><strong>Ejemplo básico:</strong></p>
+            <pre><code>let nombre = "Geovanny";
+alert("Hola desde JavaScript!");</code></pre>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="https://via.placeholder.com/150" alt="JavaScript Icon">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="card slide">
+      <div class="card-header">
+        <h5 class="slide-title">Ejercicio en clase</h5>
+      </div>
+      <div class="card-body exercise">
+        <p><strong>Formulario de contacto con validación</strong></p>
+        <p>Objetivo: Crear una página web con un formulario que valide los datos antes de enviarlos.</p>
+        <ul>
+          <li>Crear un formulario con los siguientes campos: Nombre, Email, Mensaje.</li>
+          <li>Implementar validación con JavaScript para asegurarse de que los campos no estén vacíos.</li>
+          <li>Mostrar alertas en caso de error.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS and dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

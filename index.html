@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="with=device-with">
+    <meta name="description" content="Unidad 1 UTM Desarrollo Web">
+    <title> Mi pagina UTM</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Desarrolo de APP Web - UTM</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a>Acerca de mi</a>
+            <a>Galeria</a>
+            <a>Contacto</a>
+        </nav>
+    </header>
+    <main id="main">
+
+        <!-- <div>aqui </div> -->
+
+        <section id="seccion">
+            <h2 class="text-center"> Formulario de Registro</h2>
+
+            <!-- <form action="index.html" method="post"> -->
+
+                <div class="container mt-4">
+                    <label class="form-label" for="nombre">Placa</label>
+                    <input class="form-control" type="text" id="nombre" name="nombre" required>
+                </div>
+
+<!-- 
+                <div class="container mt-4">
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-control" type="email" id="email" name="email" required>
+                </div>
+
+                <div class="container mt-4">
+                    <label class="form-label" for="email" for="mensaje">Mensaje</label>
+                    <input class="form-control" type="text" id="mensaje" name="mensaje" required>
+                </div> -->
+                <div class="container mt-4">
+                    <button class="btn btn-primary"  onclick="mostrarMensaje()" >Enviar</button>
+
+                    <!-- <button class="btn btn-secondary" type="reset">Limpiar</button> -->
+
+                </div> 
+
+            <!-- </form> -->
+
+
+
+
+            <!-- <p>Hola MI nombre es Geovanny Bravo soy desarrrollador Full Stack, experiencia en Administracion y Manejo de Base de Datos, y Dockers y mas...</p> -->
+        </section>
+
+    </main>
+
+    <script>
+
+        function mostrarMensaje() {
+
+const placa = document.getElementById("nombre").value;
+alert ("La placa ingresada es: " + placa);
+
+const url='https://www.ecuadorlegalonline.com/modulo/sri/matriculacion/consultar-vehiculo.php?placa='+placa;
+
+console.log("URL: " + url);
+
+const xhr = new XMLHttpRequest();
+xhr.open("GET", url, true);
+xhr.onload = function() {
+    if (xhr.readyState === XMLHttpRequest.DONE) {
+        // if (xhr.status === 200) {
+            console.log("Respuesta del servidor: " + xhr.responseText);
+            alert("Respuesta del servidor: " + xhr.responseText);
+        // } else {
+            console.error("Error al realizar la solicitud: " + xhr.status);
+            // alert("Error al realizar la solicitud: " + xhr.status);
+        // }
+    }
+};
+xhr.send();     
+
+// fetch(url)
+// .then(response => 
+// {
+//     if (!response.ok) {
+//         throw new Error('Error en la solicitud: ' + response.status);
+//     }
+//     return response.text();
+// }
+
+// ).then(data => {
+    
+//     console.log("Respuesta del servidor: " + data);
+//     alert("Respuesta del servidor: " + data);
+// }).catch(error => {
+//     console.error("Error al realizar la solicitud: " + error);
+//     alert("Error al realizar la solicitud: " + error);
+// }); 
+            
+            // const nombre = document.getElementById("nombre").value;
+            // const email = document.getElementById("email").value;
+            // const mensaje = document.getElementById("mensaje").value;
+
+            // console.log("Nombre: " + nombre);
+            // console.log("Email: " + email);
+            // console.log("Mensaje: " + mensaje);
+
+
+            alert("Estoy Enviando el formulario, Gracias por contactarme");
+        }
+
+// alert ("Bienvenidos a mi pagina de Desarrollo Web")
+
+
+    </script>
+
+</body>
+
+
+
+</html>
